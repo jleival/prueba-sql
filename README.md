@@ -14,6 +14,22 @@ Desarrollo de la **Prueba Final de SQL** del programa de **Desafío Latam**, imp
 
 🔗 **Enlace directo:** https://youtu.be/HPzACVY3u2E
 
+### ⏱️ Índice del video (minutos por pregunta)
+
+| Sección | Rango de minutos | Contenido |
+| :--- | :---: | :--- |
+| **Introducción** | [00:00 - 00:19](https://youtu.be/HPzACVY3u2E?t=0) | Presentación de la Prueba Final SQL |
+| **Pregunta 1** | [00:20 - 01:24](https://youtu.be/HPzACVY3u2E?t=20) | Modelo relacional N:N Películas y Tags con tabla intermedia |
+| **Pregunta 2** | [01:25 - 02:24](https://youtu.be/HPzACVY3u2E?t=85) | Inserción de 5 películas, 5 tags y asociaciones |
+| **Pregunta 3** | [02:25 - 03:34](https://youtu.be/HPzACVY3u2E?t=145) | Conteo de tags por película mostrando `0` si no tiene |
+| **Pregunta 4** | [03:35 - 04:54](https://youtu.be/HPzACVY3u2E?t=215) | Creación del modelo Preguntas, Usuarios y Respuestas |
+| **Pregunta 5** | [04:55 - 06:09](https://youtu.be/HPzACVY3u2E?t=295) | Inserción de 5 usuarios, 5 preguntas y respuestas |
+| **Pregunta 6** | [06:10 - 07:14](https://youtu.be/HPzACVY3u2E?t=370) | Conteo de respuestas correctas totales por usuario |
+| **Pregunta 7** | [07:15 - 08:29](https://youtu.be/HPzACVY3u2E?t=435) | Conteo de usuarios con respuesta correcta por pregunta |
+| **Pregunta 8** | [08:30 - 10:59](https://youtu.be/HPzACVY3u2E?t=510) | Implementación y prueba de borrado en cascada (`ON DELETE CASCADE`) |
+| **Pregunta 9** | [11:00 - 12:19](https://youtu.be/HPzACVY3u2E?t=660) | Restricción `CHECK` para impedir usuarios menores de 18 años |
+| **Pregunta 10** | [12:20 - 13:44](https://youtu.be/HPzACVY3u2E?t=740) | Agregar columna `email` con restricción `UNIQUE` y cierre |
+
 ---
 
 ## 🗂️ Modelos de datos implementados
