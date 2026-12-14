@@ -10,9 +10,9 @@ Desarrollo de la **Prueba Final de SQL** del programa de **Desafío Latam**, imp
 
 ## 🎥 Video de presentación
 
-> ⏳ **Pendiente:** Enlace al video explicativo en YouTube *(se agregará una vez publicado)*.
->
-> 🔗 **YouTube:** `[Enlace al video aquí]`
+[![Ver video en YouTube](https://img.shields.io/badge/YouTube-Ver_Video_Explicativo-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/HPzACVY3u2E)
+
+🔗 **Enlace directo:** https://youtu.be/HPzACVY3u2E
 
 ---
 
